@@ -1,12 +1,10 @@
 import logging
-import requests
 
-from url_utils import generate_filename
 from firecrawl_client import FireCrawlClient
-from file_manager import save_result
-from data_validator import validate_data
+from url_utils import generate_filename
 from data_transformer import transform_data
-
+from data_validator import validate_data
+from file_manager import save_result
 
 logging.basicConfig(
     filename="errors.log",
@@ -49,9 +47,7 @@ def main():
                 print(f"Validation failed for {website}")
                 continue
 
-            step1 = website.replace("https://", "")
-            step2 = step1.split(".")[0]
-            filename = step2 + ".json"
+            filename = generate_filename(website)
 
             save_result(transformed_data, filename)
 
