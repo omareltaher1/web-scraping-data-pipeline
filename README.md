@@ -20,7 +20,7 @@ A Python-based web scraping pipeline that uses a local FireCrawl service to scra
 
 ## Project Structure
 
-```text
+```
 Firecrawl-learning/
 │
 ├── main.py
@@ -43,7 +43,7 @@ Firecrawl-learning/
 ├── pytest.ini
 └── .gitignore
 
-```markdown
+```
 ## How It Works
 
 The pipeline follows these steps:
@@ -60,7 +60,7 @@ The pipeline follows these steps:
 
 Clone the repository and create a virtual environment:
 
-```bash
+`bash`
 python -m venv .venv
 
 
@@ -76,19 +76,18 @@ The application expects the scraping endpoint to be available through the config
 
 Start the FireCrawl service first, then run:
 
-```bash
+`bash`
 python main.py
 
 The application will process the configured websites and save the results in the output/ directory as JSON files
 
-```markdown
 ## Running Tests
 
 The project uses `pytest` for automated testing.
 
 Run the complete test suite with:
 
-```bash
+`bash`
 pytest
 
 The test suit covers:
@@ -100,7 +99,6 @@ The test suit covers:
 - Main application workflow
 - Error handlin
 
-```markdown
 ## Technologies
 
 - Python
@@ -112,11 +110,13 @@ The test suit covers:
 
 ## Activate the virtual environment
 
-### Windows PowerShell
+`Windows PowerShell`
 .venv\Scripts\Activate.ps1
 
 ## Install the project dependencies:
+`bash`
 pip install -r requirements.txt
 
 ## For development and testing:
+`bash` 
 pip install -r requirements-dev.txt
